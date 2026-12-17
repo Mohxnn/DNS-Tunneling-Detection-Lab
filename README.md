@@ -51,3 +51,8 @@ For educational and defensive research in an isolated lab only. 🔒
 ## 👤 Author
 **Mohan Kumar VP** | Cybersecurity (SOC / VAPT / DFIR)
 🔗 [GitHub](https://github.com/Mohxnn)
+
+## 📩 Request / Contact
+Want to discuss the lab or get help setting it up? Open an
+[Issue](https://github.com/Mohxnn/DNS-Tunneling-Detection-Lab/issues)
+or contact me: <your mohankumarvp2403@gmail.com> | <LinkedIn https://www.linkedin.com/in/mohan-kumar-v-p-453217302>
